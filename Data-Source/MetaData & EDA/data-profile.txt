@@ -1,0 +1,16 @@
+Data profile - Sheet 2009-2010
+
+1. Total rows: 525461
+
+2. Missing Customer ID: 107927 rows
+Example: Invoice 489548, StockCode 22138, BAKING SET 9 PIECE RETROSPOT, Quantity 3, Price 4.95, CustomerID blank
+
+3. Zero or negative Quantity: 12326 rows
+Example: Invoice 489464, StockCode 21733, Quantity -96, Price 0
+
+4. Zero or negative Price: 3690 rows
+Example: Invoice 489467, StockCode 85123A, Quantity -192, Price 0
+
+5. Cancellation invoices (start with C): 10206 rows
+
+6. Duplicate rows: 6865 rows

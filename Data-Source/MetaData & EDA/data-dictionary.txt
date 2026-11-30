@@ -1,0 +1,8 @@
+1. Invoice | text | Invoice number. Starts with C if it is a cancellation | Example: 489434 | Quality note: C invoices are cancellations
+2. StockCode | text | Product code | Example: 85048 | Quality note: some rows have it blank
+3. Description | text | Product name | Example: BAKING SET 9 PIECE RETROSPOT | Quality note: some rows blank or have notes like "mixed"
+4. Quantity | integer | Units sold in the line | Example: 12 | Quality note: negative values exist
+5. InvoiceDate | datetime | Date and time of the invoice | Example: 12/1/2009 7:45 | Quality note: must be converted to a real date
+6. Price | decimal | Price per unit | Example: 6.95 | Quality note: zero values exist
+7. Customer ID | integer | Customer number | Example: 13085 | Quality note: 107927 rows blank
+8. Country | text | Customer country | Example: United Kingdom | Quality note: none found
