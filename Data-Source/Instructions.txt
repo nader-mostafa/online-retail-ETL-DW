@@ -1,0 +1,9 @@
+COUNTRIES SOURCE: HOW TO LOAD
+
+1. Run the SQL script first (SQL\rebuild_all.sql) in SSMS.
+2. Then import Countries.csv:
+   OnlineRetailSource > right click > Tasks > Import Flat File
+   File: Countries.csv | Table name: Countries_Source
+3. Rename column1 to Country, then run:
+   DELETE FROM dbo.Countries_Source WHERE Country = 'Country';
+4. Check: SELECT COUNT(*) FROM dbo.Countries_Source;  (must be 43)
