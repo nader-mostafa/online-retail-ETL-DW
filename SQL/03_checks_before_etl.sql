@@ -1,4 +1,8 @@
---  before ETL 
+-- 03 - checks before ETL
+-- row count of every table + total LineTotal, to see the state before running the package
+
+USE OnlineRetailDW;
+GO
 
 SELECT 'stg_InvoiceLines' AS TableName, COUNT(*) AS Rows FROM dbo.stg_InvoiceLines
 UNION ALL SELECT 'DimCustomers', COUNT(*) FROM dbo.DimCustomers

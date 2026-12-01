@@ -1,3 +1,6 @@
+-- 02 - create the DW tables
+-- 4 dimensions + FactSales (star schema), RejectedRows for bad rows, ETL_Audit for the package log
+-- run after 01
 
 USE OnlineRetailDW;
 GO
