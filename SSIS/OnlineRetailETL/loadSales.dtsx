@@ -11,8 +11,8 @@
   DTS:LocaleID="1033"
   DTS:ObjectName="loadSales"
   DTS:PackageType="5"
-  DTS:VersionBuild="65"
-  DTS:VersionGUID="{ABA6D16B-B7F3-4DDF-AB0B-6ACA89BF8CDC}">
+  DTS:VersionBuild="70"
+  DTS:VersionGUID="{84B55DD0-D89C-4F33-B134-69AC1095C2B2}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -153,7 +153,7 @@
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="0"
           DTS:ConnectRetryInterval="0"
-          DTS:ConnectionString="Provider=Microsoft.ACE.OLEDB.12.0;Data Source=N:\Project DM\Data-Source\Dates.xlsx;Extended Properties=&quot;Excel 12.0 XML;HDR=YES&quot;;" />
+          DTS:ConnectionString="Provider=Microsoft.ACE.OLEDB.12.0;Data Source=N:\Project DM\Data-Source\Dates.xlsx;Extended Properties=&quot;EXCEL 12.0 XML;HDR=YES&quot;;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
     <DTS:ConnectionManager
@@ -3156,7 +3156,7 @@ where [refTable].[Country] = ?</property>
                   containsID="true"
                   dataType="System.String"
                   description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
-                  name="ParameterMap">#{Package\DFT - Load Invoice Lines\232:invalid};</property>
+                  name="ParameterMap">#{Package\DFT - Load Invoice Lines\557:invalid};</property>
                 <property
                   dataType="System.Int32"
                   description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -3314,7 +3314,7 @@ where [refTable].[CustomerID] = ? and [refTable].[Country] = ?</property>
                   containsID="true"
                   dataType="System.String"
                   description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
-                  name="ParameterMap">#{Package\DFT - Load Invoice Lines\229:invalid};#{Package\DFT - Load Invoice Lines\232:invalid};</property>
+                  name="ParameterMap">#{Package\DFT - Load Invoice Lines\558:invalid};#{Package\DFT - Load Invoice Lines\557:invalid};</property>
                 <property
                   dataType="System.Int32"
                   description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -4533,7 +4533,7 @@ where [refTable].[StockCode] = ?</property>
                   containsID="true"
                   dataType="System.String"
                   description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
-                  name="ParameterMap">#{Package\DFT - Load Invoice Lines\214:invalid};</property>
+                  name="ParameterMap">#{Package\DFT - Load Invoice Lines\559:invalid};</property>
                 <property
                   dataType="System.Int32"
                   description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -6050,17 +6050,17 @@ where [refTable].[StockCode] = ?</property>
               name="Derived Column Output"
               startId="Package\DFT - Load Invoice Lines\Measures and Keys.Outputs[Derived Column Output]" />
             <path
-              refId="Package\DFT - Load Invoice Lines.Paths[Derived Column Output3]"
+              refId="Package\DFT - Load Invoice Lines.Paths[Derived Column Output1]"
               endId="Package\DFT - Load Invoice Lines\Rejected Cou.Inputs[OLE DB Destination Input]"
               name="Derived Column Output"
               startId="Package\DFT - Load Invoice Lines\Reason Cou.Outputs[Derived Column Output]" />
             <path
-              refId="Package\DFT - Load Invoice Lines.Paths[Derived Column Output1]"
+              refId="Package\DFT - Load Invoice Lines.Paths[Derived Column Output2]"
               endId="Package\DFT - Load Invoice Lines\Rejected Cu.Inputs[OLE DB Destination Input]"
               name="Derived Column Output"
               startId="Package\DFT - Load Invoice Lines\reason Cu.Outputs[Derived Column Output]" />
             <path
-              refId="Package\DFT - Load Invoice Lines.Paths[Derived Column Output2]"
+              refId="Package\DFT - Load Invoice Lines.Paths[Derived Column Output3]"
               endId="Package\DFT - Load Invoice Lines\rejected Pro.Inputs[OLE DB Destination Input]"
               name="Derived Column Output"
               startId="Package\DFT - Load Invoice Lines\Reason Pro.Outputs[Derived Column Output]" />
@@ -6081,26 +6081,26 @@ where [refTable].[StockCode] = ?</property>
               startId="Package\DFT - Load Invoice Lines\Conditional Split.Outputs[Invalid]" />
             <path
               refId="Package\DFT - Load Invoice Lines.Paths[Lookup Match Output2]"
-              endId="Package\DFT - Load Invoice Lines\Loaded.Inputs[Row Count Input 1]"
-              name="Lookup Match Output"
-              startId="Package\DFT - Load Invoice Lines\Countries.Outputs[Lookup Match Output]" />
-            <path
-              refId="Package\DFT - Load Invoice Lines.Paths[Lookup Match Output]"
               endId="Package\DFT - Load Invoice Lines\Products.Inputs[Lookup Input]"
               name="Lookup Match Output"
               startId="Package\DFT - Load Invoice Lines\Customers.Outputs[Lookup Match Output]" />
             <path
-              refId="Package\DFT - Load Invoice Lines.Paths[Lookup Match Output1]"
+              refId="Package\DFT - Load Invoice Lines.Paths[Lookup Match Output]"
               endId="Package\DFT - Load Invoice Lines\Countries.Inputs[Lookup Input]"
               name="Lookup Match Output"
               startId="Package\DFT - Load Invoice Lines\Products.Outputs[Lookup Match Output]" />
             <path
-              refId="Package\DFT - Load Invoice Lines.Paths[Lookup No Match Output1]"
+              refId="Package\DFT - Load Invoice Lines.Paths[Lookup Match Output1]"
+              endId="Package\DFT - Load Invoice Lines\Loaded.Inputs[Row Count Input 1]"
+              name="Lookup Match Output"
+              startId="Package\DFT - Load Invoice Lines\Countries.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT - Load Invoice Lines.Paths[Lookup No Match Output]"
               endId="Package\DFT - Load Invoice Lines\Reason Pro.Inputs[Derived Column Input]"
               name="Lookup No Match Output"
               startId="Package\DFT - Load Invoice Lines\Products.Outputs[Lookup No Match Output]" />
             <path
-              refId="Package\DFT - Load Invoice Lines.Paths[Lookup No Match Output]"
+              refId="Package\DFT - Load Invoice Lines.Paths[Lookup No Match Output1]"
               endId="Package\DFT - Load Invoice Lines\reason Cu.Inputs[Derived Column Input]"
               name="Lookup No Match Output"
               startId="Package\DFT - Load Invoice Lines\Customers.Outputs[Lookup No Match Output]" />
@@ -6110,12 +6110,12 @@ where [refTable].[StockCode] = ?</property>
               name="Lookup No Match Output"
               startId="Package\DFT - Load Invoice Lines\Countries.Outputs[Lookup No Match Output]" />
             <path
-              refId="Package\DFT - Load Invoice Lines.Paths[Row Count Output 11]"
+              refId="Package\DFT - Load Invoice Lines.Paths[Row Count Output 1]"
               endId="Package\DFT - Load Invoice Lines\FactSales.Inputs[OLE DB Destination Input]"
               name="Row Count Output 1"
               startId="Package\DFT - Load Invoice Lines\Loaded.Outputs[Row Count Output 1]" />
             <path
-              refId="Package\DFT - Load Invoice Lines.Paths[Row Count Output 1]"
+              refId="Package\DFT - Load Invoice Lines.Paths[Row Count Output 11]"
               endId="Package\DFT - Load Invoice Lines\Conditional Split.Inputs[Conditional Split Input]"
               name="Row Count Output 1"
               startId="Package\DFT - Load Invoice Lines\Extracted.Outputs[Row Count Output 1]" />
@@ -6129,6 +6129,1616 @@ where [refTable].[StockCode] = ?</property>
               endId="Package\DFT - Load Invoice Lines\Customers.Inputs[Lookup Input]"
               name="valid"
               startId="Package\DFT - Load Invoice Lines\Conditional Split.Outputs[valid]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\DFT - Load Staging"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{FDA4F3E4-CBBD-498C-940F-316E31C7F625}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DFT - Load Staging"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DFT - Load Staging\2009-2010"
+              componentClassID="Microsoft.ExcelSource"
+              contactInfo="Excel Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Excel Source"
+              name="2009-2010"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">'invoices_2009_2010 $'</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mapping from parameters in the SQL command to variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT - Load Staging\2009-2010.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[2009 -2010]"
+                  connectionManagerRefId="Package.ConnectionManagers[2009 -2010]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output]"
+                  name="Excel Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Invoice]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Invoice]"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Invoice]"
+                      name="Invoice"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[StockCode]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[StockCode]"
+                      length="255"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[StockCode]"
+                      name="StockCode"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Description]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Description]"
+                      length="255"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Description]"
+                      name="Description"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Quantity]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Quantity]"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Quantity]"
+                      name="Quantity"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[InvoiceDate]"
+                      dataType="date"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[InvoiceDate]"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[InvoiceDate]"
+                      name="InvoiceDate"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Price]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Price]"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Price]"
+                      name="Price"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Customer ID]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Customer ID]"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Customer ID]"
+                      name="Customer ID"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Country]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Country]"
+                      length="255"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Country]"
+                      name="Country"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Invoice]"
+                      dataType="r8"
+                      name="Invoice" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[StockCode]"
+                      dataType="wstr"
+                      length="255"
+                      name="StockCode" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Description]"
+                      dataType="wstr"
+                      length="255"
+                      name="Description" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Quantity]"
+                      dataType="r8"
+                      name="Quantity" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[InvoiceDate]"
+                      dataType="date"
+                      name="InvoiceDate" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Price]"
+                      dataType="r8"
+                      name="Price" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Customer ID]"
+                      dataType="r8"
+                      name="Customer ID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].ExternalColumns[Country]"
+                      dataType="wstr"
+                      length="255"
+                      name="Country" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output]"
+                  isErrorOut="true"
+                  name="Excel Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Invoice]"
+                      dataType="r8"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Invoice]"
+                      name="Invoice" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[StockCode]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[StockCode]"
+                      name="StockCode" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Description]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Description]"
+                      name="Description" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Quantity]"
+                      dataType="r8"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Quantity]"
+                      name="Quantity" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[InvoiceDate]"
+                      dataType="date"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[InvoiceDate]"
+                      name="InvoiceDate" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Price]"
+                      dataType="r8"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Price]"
+                      name="Price" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Customer ID]"
+                      dataType="r8"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Customer ID]"
+                      name="Customer ID" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Country]"
+                      dataType="wstr"
+                      length="255"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[Country]"
+                      name="Country" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT - Load Staging\2010 - 2011"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="1033"
+              name="2010 - 2011"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT - Load Staging\2010 - 2011.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[2010 - 2011]"
+                  connectionManagerRefId="Package.ConnectionManagers[2010 - 2011]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Invoice]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Invoice]"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Invoice]"
+                      name="Invoice"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[StockCode]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[StockCode]"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[StockCode]"
+                      name="StockCode"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Description]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="IgnoreFailure"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Description]"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Description]"
+                      name="Description"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Quantity]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Quantity]"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Quantity]"
+                      name="Quantity"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[InvoiceDate]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[InvoiceDate]"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[InvoiceDate]"
+                      name="InvoiceDate"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Price]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Price]"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Price]"
+                      name="Price"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Customer ID]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Customer ID]"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Customer ID]"
+                      name="Customer ID"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Country]"
+                      codePage="65001"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Country]"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Country]"
+                      name="Country"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Invoice]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Invoice" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[StockCode]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="StockCode" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Description]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Description" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Quantity]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Quantity" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[InvoiceDate]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="InvoiceDate" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Price]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Price" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Customer ID]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Customer ID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].ExternalColumns[Country]"
+                      codePage="65001"
+                      dataType="str"
+                      length="50"
+                      name="Country" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="65001"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT - Load Staging\Data Conversion"
+              componentClassID="Microsoft.DataConvert"
+              contactInfo="Data Conversion;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Data Conversion"
+              localeId="1033"
+              name="Data Conversion"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input]"
+                  name="Data Conversion Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input].Columns[Invoice]"
+                      cachedDataType="r8"
+                      cachedName="Invoice"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Invoice]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input].Columns[StockCode]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="StockCode"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[StockCode]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input].Columns[Description]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Description"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Description]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input].Columns[Quantity]"
+                      cachedDataType="r8"
+                      cachedName="Quantity"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Quantity]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input].Columns[InvoiceDate]"
+                      cachedDataType="date"
+                      cachedName="InvoiceDate"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[InvoiceDate]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input].Columns[Price]"
+                      cachedDataType="r8"
+                      cachedName="Price"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Price]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input].Columns[Customer ID]"
+                      cachedDataType="r8"
+                      cachedName="Customer ID"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Customer ID]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input].Columns[Country]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="Country"
+                      lineageId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Country]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output]"
+                  exclusionGroup="1"
+                  name="Data Conversion Output"
+                  synchronousInputId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Invoice]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="20"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Invoice]"
+                      name="DT-Invoice"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Invoice]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-StockCode]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-StockCode]"
+                      name="DT-StockCode"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[StockCode]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Description]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="500"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Description]"
+                      name="DT-Description"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Description]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Quantity]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Quantity]"
+                      name="DT-Quantity"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Quantity]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-InvoiceDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-InvoiceDate]"
+                      name="DT-InvoiceDate"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[InvoiceDate]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Price]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Price]"
+                      name="DT-Price"
+                      precision="10"
+                      scale="2"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Price]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Customer ID]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Customer ID]"
+                      name="DT-Customer ID"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Customer ID]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Country]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="100"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Country]"
+                      name="DT-Country"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output].Columns[Country]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Data Conversion Error Output"
+                  synchronousInputId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT - Load Staging\Data Conversion 1"
+              componentClassID="Microsoft.DataConvert"
+              contactInfo="Data Conversion;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Data Conversion"
+              localeId="1033"
+              name="Data Conversion 1"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input]"
+                  name="Data Conversion Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input].Columns[StockCode]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="StockCode"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[StockCode]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input].Columns[Description]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Description"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Description]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input].Columns[Quantity]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Quantity"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Quantity]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input].Columns[InvoiceDate]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="InvoiceDate"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[InvoiceDate]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input].Columns[Price]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Price"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Price]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input].Columns[Customer ID]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Customer ID"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Customer ID]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input].Columns[Country]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Country"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Country]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input].Columns[Invoice]"
+                      cachedCodepage="65001"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Invoice"
+                      lineageId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Invoice]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output]"
+                  exclusionGroup="1"
+                  name="Data Conversion Output"
+                  synchronousInputId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-StockCode]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-StockCode]"
+                      name="DT-StockCode"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[StockCode]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Description]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="500"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Description]"
+                      name="DT-Description"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Description]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Quantity]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="IgnoreFailure"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Quantity]"
+                      name="DT-Quantity"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Quantity]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-InvoiceDate]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="IgnoreFailure"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-InvoiceDate]"
+                      name="DT-InvoiceDate"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[InvoiceDate]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Price]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="IgnoreFailure"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Price]"
+                      name="DT-Price"
+                      precision="10"
+                      scale="2"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Price]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Customer ID]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Customer ID]"
+                      name="DT-Customer ID"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Customer ID]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Country]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="100"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Country]"
+                      name="DT-Country"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Country]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Invoice]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="20"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Invoice]"
+                      name="DT-Invoice"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output].Columns[Invoice]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Data Conversion Error Output"
+                  synchronousInputId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT - Load Staging\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[stg_InvoiceLines]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT - Load Staging\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Db.OnlineRetailDW]"
+                  connectionManagerRefId="Package.ConnectionManagers[Db.OnlineRetailDW]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DT-Invoice]"
+                      cachedDataType="wstr"
+                      cachedLength="20"
+                      cachedName="DT-Invoice"
+                      externalMetadataColumnId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Invoice]"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Invoice]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DT-StockCode]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DT-StockCode"
+                      externalMetadataColumnId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[StockCode]"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-StockCode]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DT-Description]"
+                      cachedDataType="wstr"
+                      cachedLength="500"
+                      cachedName="DT-Description"
+                      externalMetadataColumnId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Description]"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Description]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DT-Quantity]"
+                      cachedDataType="i4"
+                      cachedName="DT-Quantity"
+                      externalMetadataColumnId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Quantity]"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Quantity]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DT-InvoiceDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="DT-InvoiceDate"
+                      externalMetadataColumnId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[InvoiceDate]"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-InvoiceDate]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DT-Price]"
+                      cachedDataType="numeric"
+                      cachedName="DT-Price"
+                      cachedPrecision="10"
+                      cachedScale="2"
+                      externalMetadataColumnId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Price]"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Price]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DT-Customer ID]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DT-Customer ID"
+                      externalMetadataColumnId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[CustomerID]"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Customer ID]" />
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DT-Country]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="DT-Country"
+                      externalMetadataColumnId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Country]"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Country]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Invoice]"
+                      dataType="wstr"
+                      length="20"
+                      name="Invoice" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[StockCode]"
+                      dataType="wstr"
+                      length="50"
+                      name="StockCode" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Description]"
+                      dataType="wstr"
+                      length="500"
+                      name="Description" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Quantity]"
+                      dataType="wstr"
+                      length="50"
+                      name="Quantity" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[InvoiceDate]"
+                      dataType="wstr"
+                      length="50"
+                      name="InvoiceDate" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Price]"
+                      dataType="wstr"
+                      length="50"
+                      name="Price" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[CustomerID]"
+                      dataType="wstr"
+                      length="50"
+                      name="CustomerID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Country]"
+                      dataType="wstr"
+                      length="100"
+                      name="Country" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT - Load Staging\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT - Load Staging\Union All"
+              componentClassID="Microsoft.UnionAll"
+              contactInfo="Union All;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Combines rows from multiple data flows without sorting. For example, add rows back to a data flow after correction of errors. If sorting is important, we recommend using the Merge transformation."
+              name="Union All"
+              version="1">
+              <inputs>
+                <input
+                  refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 1]"
+                  name="Union All Input 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 1].Columns[DT-StockCode]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DT-StockCode"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-StockCode]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-StockCode]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 1].Columns[DT-Description]"
+                      cachedDataType="wstr"
+                      cachedLength="500"
+                      cachedName="DT-Description"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Description]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Description]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 1].Columns[DT-Quantity]"
+                      cachedDataType="i4"
+                      cachedName="DT-Quantity"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Quantity]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Quantity]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 1].Columns[DT-InvoiceDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="DT-InvoiceDate"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-InvoiceDate]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-InvoiceDate]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 1].Columns[DT-Price]"
+                      cachedDataType="numeric"
+                      cachedName="DT-Price"
+                      cachedPrecision="10"
+                      cachedScale="2"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Price]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Price]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 1].Columns[DT-Customer ID]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DT-Customer ID"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Customer ID]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Customer ID]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 1].Columns[DT-Country]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="DT-Country"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Country]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Country]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 1].Columns[DT-Invoice]"
+                      cachedDataType="wstr"
+                      cachedLength="20"
+                      cachedName="DT-Invoice"
+                      lineageId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output].Columns[DT-Invoice]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Invoice]}</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+                <input
+                  refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 2]"
+                  hasSideEffects="true"
+                  name="Union All Input 2">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 2].Columns[DT-Invoice]"
+                      cachedDataType="wstr"
+                      cachedLength="20"
+                      cachedName="DT-Invoice"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Invoice]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Invoice]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 2].Columns[DT-StockCode]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DT-StockCode"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-StockCode]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-StockCode]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 2].Columns[DT-Description]"
+                      cachedDataType="wstr"
+                      cachedLength="500"
+                      cachedName="DT-Description"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Description]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Description]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 2].Columns[DT-Quantity]"
+                      cachedDataType="i4"
+                      cachedName="DT-Quantity"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Quantity]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Quantity]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 2].Columns[DT-InvoiceDate]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="DT-InvoiceDate"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-InvoiceDate]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-InvoiceDate]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 2].Columns[DT-Price]"
+                      cachedDataType="numeric"
+                      cachedName="DT-Price"
+                      cachedPrecision="10"
+                      cachedScale="2"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Price]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Price]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 2].Columns[DT-Customer ID]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="DT-Customer ID"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Customer ID]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Customer ID]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 2].Columns[DT-Country]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="DT-Country"
+                      lineageId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output].Columns[DT-Country]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Country]}</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+                <input
+                  refId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 3]"
+                  dangling="true"
+                  hasSideEffects="true"
+                  name="Union All Input 3">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1]"
+                  name="Union All Output 1">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-StockCode]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-StockCode]"
+                      name="DT-StockCode" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Description]"
+                      dataType="wstr"
+                      length="500"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Description]"
+                      name="DT-Description" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Quantity]"
+                      dataType="i4"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Quantity]"
+                      name="DT-Quantity" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-InvoiceDate]"
+                      dataType="dbTimeStamp"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-InvoiceDate]"
+                      name="DT-InvoiceDate" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Price]"
+                      dataType="numeric"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Price]"
+                      name="DT-Price"
+                      precision="10"
+                      scale="2" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Customer ID]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Customer ID]"
+                      name="DT-Customer ID" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Country]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Country]"
+                      name="DT-Country" />
+                    <outputColumn
+                      refId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Invoice]"
+                      dataType="wstr"
+                      length="20"
+                      lineageId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1].Columns[DT-Invoice]"
+                      name="DT-Invoice" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DFT - Load Staging.Paths[Data Conversion Output]"
+              endId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 2]"
+              name="Data Conversion Output"
+              startId="Package\DFT - Load Staging\Data Conversion.Outputs[Data Conversion Output]" />
+            <path
+              refId="Package\DFT - Load Staging.Paths[Data Conversion Output1]"
+              endId="Package\DFT - Load Staging\Union All.Inputs[Union All Input 1]"
+              name="Data Conversion Output"
+              startId="Package\DFT - Load Staging\Data Conversion 1.Outputs[Data Conversion Output]" />
+            <path
+              refId="Package\DFT - Load Staging.Paths[Excel Source Output]"
+              endId="Package\DFT - Load Staging\Data Conversion.Inputs[Data Conversion Input]"
+              name="Excel Source Output"
+              startId="Package\DFT - Load Staging\2009-2010.Outputs[Excel Source Output]" />
+            <path
+              refId="Package\DFT - Load Staging.Paths[Flat File Source Output]"
+              endId="Package\DFT - Load Staging\Data Conversion 1.Inputs[Data Conversion Input]"
+              name="Flat File Source Output"
+              startId="Package\DFT - Load Staging\2010 - 2011.Outputs[Flat File Source Output]" />
+            <path
+              refId="Package\DFT - Load Staging.Paths[Union All Output 1]"
+              endId="Package\DFT - Load Staging\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Union All Output 1"
+              startId="Package\DFT - Load Staging\Union All.Outputs[Union All Output 1]" />
           </paths>
         </pipeline>
       </DTS:ObjectData>
@@ -6171,7 +7781,7 @@ where [refTable].[StockCode] = ?</property>
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
           SQLTask:Connection="{65A3183E-77B1-45DA-90B4-BA5DFB050945}"
-          SQLTask:SqlStatementSource="USE OnlineRetailDW;&#xA;&#xA;DELETE FROM dbo.FactSales;&#xA;DELETE FROM dbo.DimCustomers;&#xA;DELETE FROM dbo.DimProducts;&#xA;DELETE FROM dbo.DimCountries;&#xA;DELETE FROM dbo.DimDate;&#xA;&#xA;TRUNCATE TABLE dbo.stg_InvoiceLines;&#xA; " xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          SQLTask:SqlStatementSource="USE OnlineRetailDW;&#xA;&#xA;DELETE FROM dbo.FactSales;&#xA;DELETE FROM dbo.DimCustomers;&#xA;DELETE FROM dbo.DimProducts;&#xA;DELETE FROM dbo.DimCountries;&#xA;DELETE FROM dbo.DimDate;&#xA;DELETE FROM dbo.RejectedRows;&#xA;&#xA;TRUNCATE TABLE dbo.stg_InvoiceLines;&#xA; " xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
       </DTS:ObjectData>
     </DTS:Executable>
   </DTS:Executables>
@@ -6179,11 +7789,11 @@ where [refTable].[StockCode] = ?</property>
     <DTS:PrecedenceConstraint
       DTS:refId="Package.PrecedenceConstraints[Constraint]"
       DTS:CreationName=""
-      DTS:DTSID="{FB00F797-0ED2-4F71-B670-6A3013607729}"
+      DTS:DTSID="{508D168F-953F-4962-8DF9-0D83CEF05796}"
       DTS:From="Package\SQL - Prepare Staging"
       DTS:LogicalAnd="True"
       DTS:ObjectName="Constraint"
-      DTS:To="Package\DFT - Load DimCountries" />
+      DTS:To="Package\DFT - Load Staging" />
     <DTS:PrecedenceConstraint
       DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
       DTS:CreationName=""
@@ -6224,6 +7834,14 @@ where [refTable].[StockCode] = ?</property>
       DTS:LogicalAnd="True"
       DTS:ObjectName="Constraint 5"
       DTS:To="Package\SQL - Audit and Validate" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 6]"
+      DTS:CreationName=""
+      DTS:DTSID="{CD520D9B-2A58-4BE4-8118-A9E6DAF23B13}"
+      DTS:From="Package\DFT - Load Staging"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 6"
+      DTS:To="Package\DFT - Load DimCountries" />
   </DTS:PrecedenceConstraints>
   <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
 <!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
@@ -6240,68 +7858,34 @@ where [refTable].[StockCode] = ?</property>
         <NodeLayout
           Size="204,42"
           Id="Package\DFT - Load DimCountries"
-          TopLeft="322,133.166666666667" />
+          TopLeft="439.777777777778,103.166666666667" />
         <NodeLayout
           Size="210,42"
           Id="Package\DFT - Load DimCustomers"
-          TopLeft="326.666666666667,229" />
+          TopLeft="444.444444444445,199" />
         <NodeLayout
           Size="186,42"
           Id="Package\DFT - Load DimDates"
-          TopLeft="338.5,396.666666666667" />
+          TopLeft="456.277777777778,366.666666666667" />
         <NodeLayout
           Size="200,42"
           Id="Package\DFT - Load DimProducts"
-          TopLeft="332,318.166666666667" />
+          TopLeft="449.777777777778,288.166666666667" />
         <NodeLayout
           Size="201,42"
           Id="Package\DFT - Load Invoice Lines"
-          TopLeft="337,481.5" />
+          TopLeft="454.777777777778,451.5" />
         <NodeLayout
           Size="200,42"
           Id="Package\SQL - Audit and Validate"
-          TopLeft="342,577.5" />
+          TopLeft="459.777777777778,547.500000000001" />
         <NodeLayout
           Size="190,42"
           Id="Package\SQL - Prepare Staging"
-          TopLeft="337,46.3333333333333" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Constraint]"
-          TopLeft="432,88.3333333333333">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-8,44.8333333333337"
-              Start="0,0"
-              End="-8,37.3333333333337">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,18.4166666666668" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,18.4166666666668"
-                    Point2="0,22.4166666666668"
-                    Point3="-4,22.4166666666668" />
-                  <mssgle:LineSegment
-                    End="-4,22.4166666666668" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-4,22.4166666666668"
-                    Point2="-8,22.4166666666668"
-                    Point3="-8,26.4166666666668" />
-                  <mssgle:LineSegment
-                    End="-8,37.3333333333337" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
+          TopLeft="84.7777777777781,16.3333333333333" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 1]"
-          TopLeft="427.833333333333,175.166666666667">
+          TopLeft="545.611111111111,145.166666666667">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -6323,7 +7907,7 @@ where [refTable].[StockCode] = ?</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 2]"
-          TopLeft="431.833333333333,271">
+          TopLeft="549.611111111111,241">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -6345,7 +7929,7 @@ where [refTable].[StockCode] = ?</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 3]"
-          TopLeft="431.75,360.166666666667">
+          TopLeft="549.527777777778,330.166666666667">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -6367,7 +7951,7 @@ where [refTable].[StockCode] = ?</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 4]"
-          TopLeft="434.5,438.666666666667">
+          TopLeft="552.277777777778,408.666666666667">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -6389,18 +7973,66 @@ where [refTable].[StockCode] = ?</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 5]"
-          TopLeft="439.75,523.5">
+          TopLeft="557.527777777778,493.5">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,54"
+              EndConnector="0,53.9999999999999"
               Start="0,0"
-              End="0,46.5">
+              End="0,46.4999999999999">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,46.5" />
+                    End="0,46.4999999999999" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="175,42"
+          Id="Package\DFT - Load Staging"
+          TopLeft="454,17" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="274.777777777778,37.6666666666667">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="179.222222222222,0"
+              Start="0,0"
+              End="171.722222222222,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="171.722222222222,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 6]"
+          TopLeft="541.638888888889,59">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,44.166666666667"
+              Start="0,0"
+              End="0,36.666666666667">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,36.666666666667" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -6416,18 +8048,18 @@ where [refTable].[StockCode] = ?</property>
     design-time-name="Package\DFT - Load DimCountries">
     <LayoutInfo>
       <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="177,42"
           Id="Package\DFT - Load DimCountries\OLE DB Destination"
-          TopLeft="306.333333333333,328" />
+          TopLeft="356.333333333333,336.333333333333" />
         <NodeLayout
           Size="143,75"
           Id="Package\DFT - Load DimCountries\OLE DB Source"
-          TopLeft="321.5,38.8333333333333" />
+          TopLeft="371.5,47.1666666666666" />
         <EdgeLayout
           Id="Package\DFT - Load DimCountries.Paths[OLE DB Source Output]"
-          TopLeft="393.916666666667,113.833333333333">
+          TopLeft="443.916666666667,122.166666666666">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -6444,7 +8076,9 @@ where [refTable].[StockCode] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
@@ -6480,7 +8114,7 @@ where [refTable].[StockCode] = ?</property>
     design-time-name="Package\DFT - Load DimCustomers">
     <LayoutInfo>
       <GraphLayout
-        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="177,42"
           Id="Package\DFT - Load DimCustomers\OLE DB Destination"
@@ -6524,7 +8158,9 @@ where [refTable].[StockCode] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -6558,7 +8194,9 @@ where [refTable].[StockCode] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
@@ -6581,11 +8219,19 @@ where [refTable].[StockCode] = ?</property>
     design-time-name="Package\DFT - Load DimDates">
     <LayoutInfo>
       <GraphLayout
-        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="144,42"
           Id="Package\DFT - Load DimDates\Excel Source"
           TopLeft="496,37" />
+        <NodeLayout
+          Size="177,42"
+          Id="Package\DFT - Load DimDates\OLE DB Destination"
+          TopLeft="480,346" />
+        <NodeLayout
+          Size="158,42"
+          Id="Package\DFT - Load DimDates\Derived Column"
+          TopLeft="477,239" />
         <NodeLayout
           Size="161,42"
           Id="Package\DFT - Load DimDates\Data Conversion"
@@ -6609,39 +8255,11 @@ where [refTable].[StockCode] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="158,42"
-          Id="Package\DFT - Load DimDates\Derived Column"
-          TopLeft="477,239" />
-        <EdgeLayout
-          Id="Package\DFT - Load DimDates.Paths[Data Conversion Output]"
-          TopLeft="558.75,192">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,47"
-              Start="0,0"
-              End="0,39.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,39.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="177,42"
-          Id="Package\DFT - Load DimDates\OLE DB Destination"
-          TopLeft="480,346" />
         <EdgeLayout
           Id="Package\DFT - Load DimDates.Paths[Derived Column Output]"
           TopLeft="556,281">
@@ -6673,12 +8291,64 @@ where [refTable].[StockCode] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT - Load DimDates.Paths[Data Conversion Output]"
+          TopLeft="558.75,192">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,47"
+              Start="0,0"
+              End="0,39.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,39.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
     </LayoutInfo>
   </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT - Load DimDates\Excel Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT - Load DimDates\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
   <TaskHost
     design-time-name="Package\DFT - Load DimProducts">
     <LayoutInfo>
@@ -6735,7 +8405,9 @@ where [refTable].[StockCode] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -6769,7 +8441,9 @@ where [refTable].[StockCode] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -6791,7 +8465,9 @@ where [refTable].[StockCode] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -6813,7 +8489,9 @@ where [refTable].[StockCode] = ?</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -6933,7 +8611,7 @@ where [refTable].[StockCode] = ?</property>
       <Property>
         <Name>OverwriteParamsSQLProp</Name>
         <Value
-          type="q2:boolean">false</Value>
+          type="q2:string">false</Value>
       </Property>
       <Property>
         <Name>UsedTableName</Name>
@@ -6943,7 +8621,7 @@ where [refTable].[StockCode] = ?</property>
       <Property>
         <Name>TableInfoObjectType</Name>
         <Value
-          type="q4:int">0</Value>
+          type="q4:string">0</Value>
       </Property>
       <Property>
         <Name>DataSourceViewID</Name>
@@ -6995,113 +8673,87 @@ where [refTable].[StockCode] = ?</property>
       <GraphLayout
         Capacity="64" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="132,42"
-          Id="Package\DFT - Load Invoice Lines\2009-2010"
-          TopLeft="370,15.75" />
+          Size="125,42"
+          Id="Package\DFT - Load Invoice Lines\Extracted"
+          TopLeft="580,308.75" />
+        <NodeLayout
+          Size="161,42"
+          Id="Package\DFT - Load Invoice Lines\Data Conversion 1"
+          TopLeft="633,77.75" />
+        <NodeLayout
+          Size="161,42"
+          Id="Package\DFT - Load Invoice Lines\Data Conversion"
+          TopLeft="470,78" />
+        <NodeLayout
+          Size="146,42"
+          Id="Package\DFT - Load Invoice Lines\Rejected Cou"
+          TopLeft="233.75,628" />
+        <NodeLayout
+          Size="140,42"
+          Id="Package\DFT - Load Invoice Lines\Reason Cou"
+          TopLeft="468.75,640" />
+        <NodeLayout
+          Size="123,42"
+          Id="Package\DFT - Load Invoice Lines\Union All"
+          TopLeft="581.25,148.75" />
+        <NodeLayout
+          Size="126,42"
+          Id="Package\DFT - Load Invoice Lines\Countries"
+          TopLeft="676.5,644.75" />
+        <NodeLayout
+          Size="130,42"
+          Id="Package\DFT - Load Invoice Lines\reason Cu"
+          TopLeft="473.75,470" />
+        <NodeLayout
+          Size="159,42"
+          Id="Package\DFT - Load Invoice Lines\Conditional Split"
+          TopLeft="564,378.75" />
         <NodeLayout
           Size="137,42"
           Id="Package\DFT - Load Invoice Lines\2010 - 2011"
           TopLeft="780,16.75" />
         <NodeLayout
-          Size="161,42"
-          Id="Package\DFT - Load Invoice Lines\Data Conversion"
-          TopLeft="470,78" />
-        <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Excel Source Output]"
-          TopLeft="502,36.75">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="48.5,41.25"
-              Start="0,0"
-              End="48.5,33.75">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="44.5,0" />
-                  <mssgle:CubicBezierSegment
-                    Point1="44.5,0"
-                    Point2="48.5,0"
-                    Point3="48.5,4" />
-                  <mssgle:LineSegment
-                    End="48.5,33.75" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
+          Size="132,42"
+          Id="Package\DFT - Load Invoice Lines\Customers"
+          TopLeft="671,468.75" />
         <NodeLayout
-          Size="161,42"
-          Id="Package\DFT - Load Invoice Lines\Data Conversion 1"
-          TopLeft="633,77.75" />
-        <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Flat File Source Output]"
-          TopLeft="780,37.75">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-66.5,40"
-              Start="0,0"
-              End="-66.5,32.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="-62.5,0" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-62.5,0"
-                    Point2="-66.5,0"
-                    Point3="-66.5,4" />
-                  <mssgle:LineSegment
-                    End="-66.5,32.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
+          Size="139,42"
+          Id="Package\DFT - Load Invoice Lines\Rejected Cu"
+          TopLeft="242.5,481.25" />
+        <NodeLayout
+          Size="138,42"
+          Id="Package\DFT - Load Invoice Lines\rejected Pro"
+          TopLeft="251.25,559.25" />
+        <NodeLayout
+          Size="154,42"
+          Id="Package\DFT - Load Invoice Lines\Rejected Rules"
+          TopLeft="38.75,465" />
+        <NodeLayout
+          Size="116,42"
+          Id="Package\DFT - Load Invoice Lines\Loaded"
+          TopLeft="900,645" />
+        <NodeLayout
+          Size="137,42"
+          Id="Package\DFT - Load Invoice Lines\Reason Pro"
+          TopLeft="470,556.25" />
         <NodeLayout
           Size="176,42"
           Id="Package\DFT - Load Invoice Lines\Measures and Keys"
           TopLeft="562,238.75" />
         <NodeLayout
-          Size="125,42"
-          Id="Package\DFT - Load Invoice Lines\Extracted"
-          TopLeft="580,308.75" />
-        <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Derived Column Output]"
-          TopLeft="646.25,280.75">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,28"
-              Start="0,0"
-              End="0,20.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,20.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
+          Size="128,42"
+          Id="Package\DFT - Load Invoice Lines\FactSales"
+          TopLeft="887.5,546.25" />
         <NodeLayout
-          Size="159,42"
-          Id="Package\DFT - Load Invoice Lines\Conditional Split"
-          TopLeft="564,378.75" />
+          Size="132,42"
+          Id="Package\DFT - Load Invoice Lines\2009-2010"
+          TopLeft="370,15.75" />
+        <NodeLayout
+          Size="122,42"
+          Id="Package\DFT - Load Invoice Lines\Products"
+          TopLeft="671.5,548.75" />
         <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Row Count Output 1]"
+          Id="Package\DFT - Load Invoice Lines.Paths[Row Count Output 11]"
           TopLeft="643,350.75">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -7122,56 +8774,102 @@ where [refTable].[StockCode] = ?</property>
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="126,42"
-          Id="Package\DFT - Load Invoice Lines\Countries"
-          TopLeft="676.5,644.75" />
-        <NodeLayout
-          Size="122,42"
-          Id="Package\DFT - Load Invoice Lines\Products"
-          TopLeft="671.5,548.75" />
-        <NodeLayout
-          Size="132,42"
-          Id="Package\DFT - Load Invoice Lines\Customers"
-          TopLeft="671,468.75" />
         <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[valid]"
-          TopLeft="668.666666666667,420.75">
+          Id="Package\DFT - Load Invoice Lines.Paths[Row Count Output 1]"
+          TopLeft="954.75,645">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="68.3333333333334,48"
+              EndConnector="0,-56.75"
               Start="0,0"
-              End="68.3333333333334,40.5">
+              End="0,-49.25">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,15.4869240348692" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,15.4869240348692"
-                    Point2="0,19.4869240348692"
-                    Point3="4,19.4869240348692" />
+                    End="0,-49.25" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT - Load Invoice Lines.Paths[Lookup No Match Output2]"
+          TopLeft="676.5,663.375">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-67.75,0"
+              Start="0,0"
+              End="-60.25,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
                   <mssgle:LineSegment
-                    End="64.3333333333334,19.4869240348692" />
-                  <mssgle:CubicBezierSegment
-                    Point1="64.3333333333334,19.4869240348692"
-                    Point2="68.3333333333334,19.4869240348692"
-                    Point3="68.3333333333334,23.4869240348692" />
-                  <mssgle:LineSegment
-                    End="68.3333333333334,40.5" />
+                    End="-60.25,0" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="23.3446744791667,24.4869240348692,21.643984375,9.7490234375"
+              BoundingBox="-85.93138671875,5,111.6127734375,11.609375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Lookup Match Output]"
+          Id="Package\DFT - Load Invoice Lines.Paths[Lookup No Match Output1]"
+          TopLeft="671,490.375">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-67.25,0"
+              Start="0,0"
+              End="-59.75,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-59.75,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-85.68138671875,5,111.6127734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT - Load Invoice Lines.Paths[Lookup No Match Output]"
+          TopLeft="671.5,573.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-64.5,0"
+              Start="0,0"
+              End="-57,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-57,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-84.30638671875,5,111.6127734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT - Load Invoice Lines.Paths[Lookup Match Output2]"
           TopLeft="734.75,510.75">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -7196,6 +8894,30 @@ where [refTable].[StockCode] = ?</property>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\DFT - Load Invoice Lines.Paths[Lookup Match Output1]"
+          TopLeft="802.5,665.875">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="97.5,0"
+              Start="0,0"
+              End="90,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="90,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-3.19138671875,5,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT - Load Invoice Lines.Paths[Lookup Match Output]"
           TopLeft="736,590.75">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -7218,10 +8940,6 @@ where [refTable].[StockCode] = ?</property>
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="154,42"
-          Id="Package\DFT - Load Invoice Lines\Rejected Rules"
-          TopLeft="38.75,465" />
         <EdgeLayout
           Id="Package\DFT - Load Invoice Lines.Paths[Invalid]"
           TopLeft="618.333333333333,420.75">
@@ -7258,72 +8976,86 @@ where [refTable].[StockCode] = ?</property>
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="130,42"
-          Id="Package\DFT - Load Invoice Lines\reason Cu"
-          TopLeft="473.75,470" />
-        <NodeLayout
-          Size="137,42"
-          Id="Package\DFT - Load Invoice Lines\Reason Pro"
-          TopLeft="470,556.25" />
-        <NodeLayout
-          Size="140,42"
-          Id="Package\DFT - Load Invoice Lines\Reason Cou"
-          TopLeft="468.75,640" />
         <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Lookup No Match Output]"
-          TopLeft="671,490.375">
+          Id="Package\DFT - Load Invoice Lines.Paths[Flat File Source Output]"
+          TopLeft="780,37.75">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-67.25,0"
+              EndConnector="-66.5,40"
               Start="0,0"
-              End="-59.75,0">
+              End="-66.5,32.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="-59.75,0" />
+                    End="-62.5,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-62.5,0"
+                    Point2="-66.5,0"
+                    Point3="-66.5,4" />
+                  <mssgle:LineSegment
+                    End="-66.5,32.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-85.68138671875,5,111.6127734375,11.609375"
-              RelativePosition="Any" />
+            <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Lookup No Match Output1]"
-          TopLeft="671.5,573.5">
+          Id="Package\DFT - Load Invoice Lines.Paths[Excel Source Output]"
+          TopLeft="502,36.75">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-64.5,0"
+              EndConnector="48.5,41.25"
               Start="0,0"
-              End="-57,0">
+              End="48.5,33.75">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="-57,0" />
+                    End="44.5,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="44.5,0"
+                    Point2="48.5,0"
+                    Point3="48.5,4" />
+                  <mssgle:LineSegment
+                    End="48.5,33.75" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-84.30638671875,5,111.6127734375,11.609375"
-              RelativePosition="Any" />
+            <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="139,42"
-          Id="Package\DFT - Load Invoice Lines\Rejected Cu"
-          TopLeft="242.5,481.25" />
         <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Derived Column Output1]"
+          Id="Package\DFT - Load Invoice Lines.Paths[Derived Column Output3]"
+          TopLeft="470,578.75">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-80.75,0"
+              Start="0,0"
+              End="-73.25,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-73.25,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT - Load Invoice Lines.Paths[Derived Column Output2]"
           TopLeft="473.75,491">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -7356,62 +9088,8 @@ where [refTable].[StockCode] = ?</property>
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="138,42"
-          Id="Package\DFT - Load Invoice Lines\rejected Pro"
-          TopLeft="251.25,559.25" />
-        <NodeLayout
-          Size="146,42"
-          Id="Package\DFT - Load Invoice Lines\Rejected Cou"
-          TopLeft="233.75,628" />
         <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Derived Column Output2]"
-          TopLeft="470,578.75">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-80.75,0"
-              Start="0,0"
-              End="-73.25,0">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="-73.25,0" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Lookup No Match Output2]"
-          TopLeft="676.5,663.375">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-67.75,0"
-              Start="0,0"
-              End="-60.25,0">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="-60.25,0" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-85.93138671875,5,111.6127734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Derived Column Output3]"
+          Id="Package\DFT - Load Invoice Lines.Paths[Derived Column Output1]"
           TopLeft="468.75,661">
           <EdgeLayout.Curve>
             <mssgle:Curve
@@ -7444,90 +9122,20 @@ where [refTable].[StockCode] = ?</property>
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="116,42"
-          Id="Package\DFT - Load Invoice Lines\Loaded"
-          TopLeft="900,645" />
         <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Lookup Match Output2]"
-          TopLeft="802.5,665.875">
+          Id="Package\DFT - Load Invoice Lines.Paths[Derived Column Output]"
+          TopLeft="646.25,280.75">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="97.5,0"
+              EndConnector="0,28"
               Start="0,0"
-              End="90,0">
+              End="0,20.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="90,0" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="-3.19138671875,5,96.3827734375,11.609375"
-              RelativePosition="Any" />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="128,42"
-          Id="Package\DFT - Load Invoice Lines\FactSales"
-          TopLeft="887.5,546.25" />
-        <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Row Count Output 11]"
-          TopLeft="954.75,645">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,-56.75"
-              Start="0,0"
-              End="0,-49.25">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,-49.25" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="123,42"
-          Id="Package\DFT - Load Invoice Lines\Union All"
-          TopLeft="581.25,148.75" />
-        <EdgeLayout
-          Id="Package\DFT - Load Invoice Lines.Paths[Data Conversion Output]"
-          TopLeft="713.5,119.75">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-51.5833333333334,29"
-              Start="0,0"
-              End="-51.5833333333334,21.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,13.1765650080257" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,13.1765650080257"
-                    Point2="0,17.1765650080257"
-                    Point3="-4,17.1765650080257" />
-                  <mssgle:LineSegment
-                    End="-47.5833333333334,17.1765650080257" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-47.5833333333334,17.1765650080257"
-                    Point2="-51.5833333333334,17.1765650080257"
-                    Point3="-51.5833333333334,21.1765650080257" />
-                  <mssgle:LineSegment
-                    End="-51.5833333333334,21.5" />
+                    End="0,20.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -7571,6 +9179,76 @@ where [refTable].[StockCode] = ?</property>
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
+          Id="Package\DFT - Load Invoice Lines.Paths[Data Conversion Output]"
+          TopLeft="713.5,119.75">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-51.5833333333334,29"
+              Start="0,0"
+              End="-51.5833333333334,21.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13.1765650080257" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.1765650080257"
+                    Point2="0,17.1765650080257"
+                    Point3="-4,17.1765650080257" />
+                  <mssgle:LineSegment
+                    End="-47.5833333333334,17.1765650080257" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-47.5833333333334,17.1765650080257"
+                    Point2="-51.5833333333334,17.1765650080257"
+                    Point3="-51.5833333333334,21.1765650080257" />
+                  <mssgle:LineSegment
+                    End="-51.5833333333334,21.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT - Load Invoice Lines.Paths[valid]"
+          TopLeft="668.666666666667,420.75">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="68.3333333333334,48"
+              Start="0,0"
+              End="68.3333333333334,40.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,15.4869240348692" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,15.4869240348692"
+                    Point2="0,19.4869240348692"
+                    Point3="4,19.4869240348692" />
+                  <mssgle:LineSegment
+                    End="64.3333333333334,19.4869240348692" />
+                  <mssgle:CubicBezierSegment
+                    Point1="64.3333333333334,19.4869240348692"
+                    Point2="68.3333333333334,19.4869240348692"
+                    Point3="68.3333333333334,23.4869240348692" />
+                  <mssgle:LineSegment
+                    End="68.3333333333334,40.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="23.3446744791667,24.4869240348692,21.643984375,9.7490234375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
           Id="Package\DFT - Load Invoice Lines.Paths[Union All Output 1]"
           TopLeft="646.375,190.75">
           <EdgeLayout.Curve>
@@ -7596,51 +9274,12 @@ where [refTable].[StockCode] = ?</property>
     </LayoutInfo>
   </TaskHost>
   <PipelineComponentMetadata
-    design-time-name="Package\DFT - Load DimDates\Excel Source">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT - Load DimDates\OLE DB Destination">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT - Load Invoice Lines\2009-2010">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
     design-time-name="Package\DFT - Load Invoice Lines\Countries">
     <Properties>
       <Property>
         <Name>OverwriteParamsSQLProp</Name>
         <Value
-          type="q2:boolean">false</Value>
+          type="q2:string">false</Value>
       </Property>
       <Property>
         <Name>UsedTableName</Name>
@@ -7650,30 +9289,7 @@ where [refTable].[StockCode] = ?</property>
       <Property>
         <Name>TableInfoObjectType</Name>
         <Value
-          type="q4:int">0</Value>
-      </Property>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT - Load Invoice Lines\Products">
-    <Properties>
-      <Property>
-        <Name>OverwriteParamsSQLProp</Name>
-        <Value
-          type="q2:boolean">false</Value>
-      </Property>
-      <Property>
-        <Name>UsedTableName</Name>
-        <Value
-          type="q3:string"></Value>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q4:int">0</Value>
+          type="q4:string">0</Value>
       </Property>
       <Property>
         <Name>DataSourceViewID</Name>
@@ -7686,7 +9302,7 @@ where [refTable].[StockCode] = ?</property>
       <Property>
         <Name>OverwriteParamsSQLProp</Name>
         <Value
-          type="q2:boolean">false</Value>
+          type="q2:string">false</Value>
       </Property>
       <Property>
         <Name>UsedTableName</Name>
@@ -7696,23 +9312,10 @@ where [refTable].[StockCode] = ?</property>
       <Property>
         <Name>TableInfoObjectType</Name>
         <Value
-          type="q4:int">0</Value>
+          type="q4:string">0</Value>
       </Property>
       <Property>
         <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\DFT - Load Invoice Lines\Rejected Rules">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
       </Property>
     </Properties>
   </PipelineComponentMetadata>
@@ -7743,7 +9346,247 @@ where [refTable].[StockCode] = ?</property>
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
+    design-time-name="Package\DFT - Load Invoice Lines\Rejected Rules">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
     design-time-name="Package\DFT - Load Invoice Lines\FactSales">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT - Load Invoice Lines\2009-2010">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT - Load Invoice Lines\Products">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\DFT - Load Staging">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="161,42"
+          Id="Package\DFT - Load Staging\Data Conversion 1"
+          TopLeft="490,178" />
+        <NodeLayout
+          Size="161,42"
+          Id="Package\DFT - Load Staging\Data Conversion"
+          TopLeft="327,178.25" />
+        <NodeLayout
+          Size="123,42"
+          Id="Package\DFT - Load Staging\Union All"
+          TopLeft="438.25,249" />
+        <NodeLayout
+          Size="137,42"
+          Id="Package\DFT - Load Staging\2010 - 2011"
+          TopLeft="637,117" />
+        <NodeLayout
+          Size="132,42"
+          Id="Package\DFT - Load Staging\2009-2010"
+          TopLeft="227,116" />
+        <EdgeLayout
+          Id="Package\DFT - Load Staging.Paths[Flat File Source Output]"
+          TopLeft="637,138">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-66.5,40"
+              Start="0,0"
+              End="-66.5,32.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-62.5,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-62.5,0"
+                    Point2="-66.5,0"
+                    Point3="-66.5,4" />
+                  <mssgle:LineSegment
+                    End="-66.5,32.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT - Load Staging.Paths[Excel Source Output]"
+          TopLeft="359,137">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="48.5,41.25"
+              Start="0,0"
+              End="48.5,33.75">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="44.5,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="44.5,0"
+                    Point2="48.5,0"
+                    Point3="48.5,4" />
+                  <mssgle:LineSegment
+                    End="48.5,33.75" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT - Load Staging.Paths[Data Conversion Output]"
+          TopLeft="407.5,220.25">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="73.0833333333334,28.75"
+              Start="0,0"
+              End="73.0833333333334,21.25">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13.0284911717496" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.0284911717496"
+                    Point2="0,17.0284911717496"
+                    Point3="4,17.0284911717496" />
+                  <mssgle:LineSegment
+                    End="69.0833333333334,17.0284911717496" />
+                  <mssgle:CubicBezierSegment
+                    Point1="69.0833333333334,17.0284911717496"
+                    Point2="73.0833333333334,17.0284911717496"
+                    Point3="73.0833333333334,21.0284911717496" />
+                  <mssgle:LineSegment
+                    End="73.0833333333334,21.25" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT - Load Staging.Paths[Data Conversion Output1]"
+          TopLeft="570.5,220">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-51.5833333333334,29"
+              Start="0,0"
+              End="-51.5833333333334,21.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,13.1765650080257" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.1765650080257"
+                    Point2="0,17.1765650080257"
+                    Point3="-4,17.1765650080257" />
+                  <mssgle:LineSegment
+                    End="-47.5833333333334,17.1765650080257" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-47.5833333333334,17.1765650080257"
+                    Point2="-51.5833333333334,17.1765650080257"
+                    Point3="-51.5833333333334,21.1765650080257" />
+                  <mssgle:LineSegment
+                    End="-51.5833333333334,21.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="177,42"
+          Id="Package\DFT - Load Staging\OLE DB Destination"
+          TopLeft="413,369" />
+        <EdgeLayout
+          Id="Package\DFT - Load Staging.Paths[Union All Output 1]"
+          TopLeft="500.625,291">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,78"
+              Start="0,0"
+              End="0,70.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,70.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT - Load Staging\OLE DB Destination">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
